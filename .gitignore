@@ -1,0 +1,30 @@
+# Build output
+bin/
+obj/
+
+# Rider / VS / VS Code
+.idea/
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+.vscode/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+Logs/
+
+# SQLite local DBs (created by migrations)
+Users.API/UsersDB*
+Books.API/BooksDB*
+*.db-shm
+*.db-wal
+
+# Other
+*.tmp
